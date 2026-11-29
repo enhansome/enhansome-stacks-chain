@@ -162,7 +162,7 @@
 * [stacks.rs](https://github.com/52/stacks.rs) ⭐ 8 | 🐛 1 | 🌐 Rust | 📅 2025-04-30 - A Rust toolkit to interact with the Stacks Blockchain.
 * [stacks.py](https://github.com/rohitverma007/stackspy) ⭐ 3 | 🐛 2 | 🌐 Python | 📅 2023-10-06 - Python Library to interact with the Stacks Blockchain.
 * [go-stacks](https://github.com/cbadawi/go-stacks) ⭐ 2 | 🐛 1 | 🌐 Go | 📅 2025-02-09 - Golang SDK for interacting with the stacks blockchain.
-* [Sign-In With Stacks](https://github.com/pradel/sign-in-with-stacks/) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-23 - A library for creating and verifying Sign-In with Stacks messages.
+* [Sign-In With Stacks](https://github.com/pradel/sign-in-with-stacks/) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - A library for creating and verifying Sign-In with Stacks messages.
 * [x402 Stacks](https://www.x402stacks.xyz) - A protocol and SDK for building payment-gated APIs on the Stacks Blockchain.
 
 ### CLI
@@ -231,4 +231,4 @@ We welcome community contributions to this list. Please read the [contribution g
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

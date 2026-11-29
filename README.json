@@ -98,7 +98,7 @@
                 "id": 989947385,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T05:09:56Z",
+                "last_commit": "2026-11-28T22:09:17Z",
                 "open_issues": 0,
                 "owner": "ryanwaits",
                 "repo": "secondlayer",
@@ -730,7 +730,7 @@
                 "id": 989968506,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-23T12:04:39Z",
+                "last_commit": "2026-11-29T12:31:19Z",
                 "open_issues": 0,
                 "owner": "pradel",
                 "repo": "sign-in-with-stacks",
@@ -870,7 +870,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:59:11.323Z",
+    "last_updated": "2026-11-29T19:23:38.245Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Awesome Stacks related stuff. Stacks, the blockchain using Proof of Transfer",
