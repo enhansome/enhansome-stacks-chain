@@ -51,8 +51,8 @@
                 "id": 271441648,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T16:20:05Z",
-                "open_issues": 198,
+                "last_commit": "2026-11-30T21:12:38Z",
+                "open_issues": 199,
                 "owner": "stx-labs",
                 "repo": "clarinet",
                 "stars": 350,
@@ -98,7 +98,7 @@
                 "id": 989947385,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:09:17Z",
+                "last_commit": "2026-11-29T22:21:12Z",
                 "open_issues": 0,
                 "owner": "ryanwaits",
                 "repo": "secondlayer",
@@ -870,7 +870,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:23:38.245Z",
+    "last_updated": "2026-12-01T00:07:49.586Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Awesome Stacks related stuff. Stacks, the blockchain using Proof of Transfer",
@@ -882,7 +882,7 @@
       "open_issues": 4,
       "owner": "friedger",
       "repo": "awesome-stacks-chain",
-      "stars": 124,
+      "stars": 123,
       "topics": [
         "awesome",
         "awesome-list"
