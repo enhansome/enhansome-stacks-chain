@@ -51,7 +51,7 @@
                 "id": 271441648,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T21:12:38Z",
+                "last_commit": "2026-12-02T09:02:43Z",
                 "open_issues": 199,
                 "owner": "stx-labs",
                 "repo": "clarinet",
@@ -98,7 +98,7 @@
                 "id": 989947385,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T22:21:12Z",
+                "last_commit": "2026-12-02T03:17:26Z",
                 "open_issues": 0,
                 "owner": "ryanwaits",
                 "repo": "secondlayer",
@@ -622,7 +622,7 @@
                 "open_issues": 88,
                 "owner": "stx-labs",
                 "repo": "stacks.js",
-                "stars": 973,
+                "stars": 974,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:27:18.073Z"
@@ -762,7 +762,7 @@
                 "open_issues": 88,
                 "owner": "stx-labs",
                 "repo": "stacks.js",
-                "stars": 973,
+                "stars": 974,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:27:18.073Z"
@@ -870,7 +870,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:07:49.586Z",
+    "last_updated": "2026-12-02T09:06:51.341Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Awesome Stacks related stuff. Stacks, the blockchain using Proof of Transfer",
